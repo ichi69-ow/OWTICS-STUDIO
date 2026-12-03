@@ -1,0 +1,5 @@
+# Keep imported program and panel files byte-identical to the working copies.
+apps/** -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -1,0 +1,5602 @@
+{
+  "schema_version": 2,
+  "checked": "2026-10-22",
+  "notes": "온라인 자료 기반 초기 사전. 학습된 모델 가중치 아님. 최신 조회 결과는 작업별 glossary_used.json에 기록.",
+  "entries": [
+    {
+      "canonical": "독트린",
+      "aliases": [
+        "doctrine"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "D.Mon",
+      "aliases": [
+        "dmon",
+        "디몬"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "D.Va",
+      "aliases": [
+        "dva",
+        "디바",
+        "디바 메카"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "겐지",
+      "aliases": [
+        "genji"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "도미나",
+      "aliases": [
+        "domina"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "둠피스트",
+      "aliases": [
+        "doomfist"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "라마트라",
+      "aliases": [
+        "ramattra"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "라이프위버",
+      "aliases": [
+        "lifeweaver",
+        "라위"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "라인하르트",
+      "aliases": [
+        "reinhardt",
+        "라인"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "레킹볼",
+      "aliases": [
+        "wrecking ball",
+        "해먼드"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로드호그",
+      "aliases": [
+        "roadhog"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "루시우",
+      "aliases": [
+        "lucio"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "리퍼",
+      "aliases": [
+        "reaper"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "마우가",
+      "aliases": [
+        "mauga"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mauga/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "메르시",
+      "aliases": [
+        "mercy"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "메이",
+      "aliases": [
+        "mei"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mei/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "모이라",
+      "aliases": [
+        "moira"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/moira/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "미즈키",
+      "aliases": [
+        "mizuki"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "바스티온",
+      "aliases": [
+        "bastion"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "바티스트",
+      "aliases": [
+        "baptiste"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "벤데타",
+      "aliases": [
+        "vendetta"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "벤처",
+      "aliases": [
+        "venture"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/venture/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "브리기테",
+      "aliases": [
+        "brigitte",
+        "브리"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소전",
+      "aliases": [
+        "sojourn",
+        "쏘전",
+        "쏘젼",
+        "소죤",
+        "쏘저언"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sojourn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "솔저: 76",
+      "aliases": [
+        "soldier 76",
+        "솔저",
+        "솔저76"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "솜브라",
+      "aliases": [
+        "sombra"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "시그마",
+      "aliases": [
+        "sigma"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "시메트라",
+      "aliases": [
+        "symmetra"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/symmetra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "시에라",
+      "aliases": [
+        "sierra"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "시온",
+      "aliases": [
+        "shion"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "아나",
+      "aliases": [
+        "ana"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ana/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "안란",
+      "aliases": [
+        "anran"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "애쉬",
+      "aliases": [
+        "ashe"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ashe/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "에코",
+      "aliases": [
+        "echo"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "엠레",
+      "aliases": [
+        "emre"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/emre/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "오리사",
+      "aliases": [
+        "orisa"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "우양",
+      "aliases": [
+        "wuyang"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "위도우메이커",
+      "aliases": [
+        "widowmaker",
+        "위도우"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/widowmaker/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "윈스턴",
+      "aliases": [
+        "winston"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/winston/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "일리아리",
+      "aliases": [
+        "illari"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/illari/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "자리야",
+      "aliases": [
+        "zarya"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "정커퀸",
+      "aliases": [
+        "junker queen",
+        "정커 퀸"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "정크랫",
+      "aliases": [
+        "junkrat"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "제트팩 캣",
+      "aliases": [
+        "jetpack cat",
+        "제트팩캣"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "냥이",
+      "aliases": [
+        "고양이",
+        "제트팩 캣"
+      ],
+      "contextual_aliases": [
+        {
+          "alias": "양이",
+          "team_context": ["고양이", "제트팩 캣", "제트팩캣", "캣", "냥이"]
+        }
+      ],
+      "category": "channel_or_jargon",
+      "priority": 15,
+      "note": "고양이를 줄여 부르는 '냥이'. 주변에 고양이/제트팩 캣 문맥이 있을 때만 양이를 냥이로 보정."
+    },
+    {
+      "canonical": "젠야타",
+      "aliases": [
+        "zenyatta"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "주노",
+      "aliases": [
+        "juno"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "캐서디",
+      "aliases": [
+        "cassidy",
+        "맥크리"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/cassidy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "키리코",
+      "aliases": [
+        "kiriko"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "토르비욘",
+      "aliases": [
+        "torbjorn"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "트레이서",
+      "aliases": [
+        "tracer"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/tracer/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파라",
+      "aliases": [
+        "pharah"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "프레야",
+      "aliases": [
+        "freja"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/freja/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "한조",
+      "aliases": [
+        "hanzo"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "해저드",
+      "aliases": [
+        "hazard"
+      ],
+      "category": "hero",
+      "priority": 20,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "융합포",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광선총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "부스터",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방어 매트릭스",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "마이크로 미사일",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "자폭",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "메카 호출",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22",
+      "additional_sources": [
+        "https://overwatch.blizzard.com/ko-kr/heroes/dmon/"
+      ]
+    },
+    {
+      "canonical": "비상탈출!",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Va",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dva/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22",
+      "additional_sources": [
+        "https://overwatch.blizzard.com/ko-kr/heroes/dmon/"
+      ]
+    },
+    {
+      "canonical": "플라스마 세이버 ",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "휴대용 융합 연발총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파워 배리어",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "돌진 강타",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "융합 연발총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "추진기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "한계 돌파",
+      "aliases": [],
+      "category": "ability",
+      "hero": "D.Mon",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/dmon/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "영겁의 홀",
+      "aliases": [],
+      "category": "ability",
+      "hero": "독트린",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "주입",
+      "aliases": [],
+      "category": "ability",
+      "hero": "독트린",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "활기 드론",
+      "aliases": [],
+      "category": "ability",
+      "hero": "독트린",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "추진형 장막",
+      "aliases": [],
+      "category": "ability",
+      "hero": "독트린",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "구제",
+      "aliases": [],
+      "category": "ability",
+      "hero": "독트린",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doctrine/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로켓 해머",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라인하르트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "돌진",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라인하르트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "화염 강타",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라인하르트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방벽 방패",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라인하르트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22",
+      "additional_sources": [
+        "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/"
+      ]
+    },
+    {
+      "canonical": "대지분쇄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라인하르트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reinhardt/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "철권포",
+      "aliases": [],
+      "category": "ability",
+      "hero": "둠피스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로켓 펀치",
+      "aliases": [],
+      "category": "ability",
+      "hero": "둠피스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "지진 강타",
+      "aliases": [],
+      "category": "ability",
+      "hero": "둠피스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파워 블락",
+      "aliases": [],
+      "category": "ability",
+      "hero": "둠피스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파멸의 일격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "둠피스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/doomfist/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수리검",
+      "aliases": [],
+      "category": "ability",
+      "hero": "겐지",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "튕겨내기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "겐지",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "질풍참",
+      "aliases": [],
+      "category": "ability",
+      "hero": "겐지",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "용검",
+      "aliases": [],
+      "category": "ability",
+      "hero": "겐지",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "사이보그의 날렵함",
+      "aliases": [],
+      "category": "ability",
+      "hero": "겐지",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/genji/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "공허 가속기 (옴닉 형태)",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라마트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "공허 방벽 (옴닉 형태)",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라마트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "응징 (네메시스 형태)",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라마트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "탐식의 소용돌이",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라마트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "절멸",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라마트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ramattra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광자 매그넘",
+      "aliases": [],
+      "category": "ability",
+      "hero": "도미나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방벽 배열",
+      "aliases": [],
+      "category": "ability",
+      "hero": "도미나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소닉 리펄서",
+      "aliases": [],
+      "category": "ability",
+      "hero": "도미나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수정 발사",
+      "aliases": [],
+      "category": "ability",
+      "hero": "도미나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "판옵티콘",
+      "aliases": [],
+      "category": "ability",
+      "hero": "도미나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/domina/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "음파 증폭기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "분위기 전환!",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "볼륨을 높여라!",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소리 파동",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소리 방벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "벽 타기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "루시우",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lucio/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "돌파",
+      "aliases": [],
+      "category": "ability",
+      "hero": "마우가",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mauga/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "터질 듯한 심장",
+      "aliases": [],
+      "category": "ability",
+      "hero": "마우가",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mauga/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광전사",
+      "aliases": [],
+      "category": "ability",
+      "hero": "마우가",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mauga/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "케이지 혈투",
+      "aliases": [],
+      "category": "ability",
+      "hero": "마우가",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mauga/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "고철 총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "로드호그",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "쓰레기 압축기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "로드호그",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "사슬 갈고리",
+      "aliases": [],
+      "category": "ability",
+      "hero": "로드호그",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "숨 돌리기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "로드호그",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "돼재앙",
+      "aliases": [],
+      "category": "ability",
+      "hero": "로드호그",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/roadhog/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "헬파이어 샷건",
+      "aliases": [],
+      "category": "ability",
+      "hero": "리퍼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "그림자 밟기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "리퍼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "망령화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "리퍼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "죽음의 꽃",
+      "aliases": [],
+      "category": "ability",
+      "hero": "리퍼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "영혼 수확",
+      "aliases": [],
+      "category": "ability",
+      "hero": "리퍼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/reaper/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "4연장 기관총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "갈고리 고정",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "구르기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22",
+      "additional_sources": [
+        "https://overwatch.blizzard.com/ko-kr/heroes/cassidy/"
+      ]
+    },
+    {
+      "canonical": "파일드라이버",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "적응형 보호막",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "지뢰밭",
+      "aliases": [],
+      "category": "ability",
+      "hero": "레킹볼",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wrecking-ball/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치유의 꽃",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "가시 연사",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "연꽃 단상",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "산들 걸음",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "구원의 손길",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생명의 나무",
+      "aliases": [],
+      "category": "ability",
+      "hero": "라이프위버",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/lifeweaver/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "설정: 강습",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바스티온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "설정: 수색",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바스티온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "A-36 전술 수류탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바스티온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "재설정",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바스티온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "설정: 포격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바스티온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/bastion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체탄 발사기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바티스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치유 파동",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바티스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "불사 장치",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바티스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "증폭 매트릭스",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바티스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "외골격 전투화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "바티스트",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/baptiste/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 손아귀",
+      "aliases": [],
+      "category": "ability",
+      "hero": "모이라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/moira/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 구슬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "모이라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/moira/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소멸",
+      "aliases": [],
+      "category": "ability",
+      "hero": "모이라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/moira/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "융화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "모이라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/moira/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "냉각총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메이",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mei/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "급속 빙결",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메이",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mei/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "빙벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메이",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mei/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "눈보라",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메이",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mei/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "영혼 수리검",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치유의 삿갓",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "속박 사슬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "종이 인형 분신술",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "결계 성역",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "회복 오라",
+      "aliases": [],
+      "category": "ability",
+      "hero": "미즈키",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mizuki/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "카두세우스 지팡이",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "카두세우스 블라스터",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수호천사",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "부활",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "천사 강림",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "발키리",
+      "aliases": [],
+      "category": "ability",
+      "hero": "메르시",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/mercy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "펄스 소총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솔저: 76",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "질주",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솔저: 76",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체장",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솔저: 76",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "나선 로켓",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솔저: 76",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "전술 조준경",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솔저: 76",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/soldier-76/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로켓 도리깨",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수리 팩",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "도리깨 투척",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방패 밀쳐내기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "집결",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "격려",
+      "aliases": [],
+      "category": "ability",
+      "hero": "브리기테",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/brigitte/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "스마트 굴착기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤처",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/venture/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "드릴 돌진",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤처",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/venture/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "잠복",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤처",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/venture/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "지각 충격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤처",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/venture/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "레일건",
+      "aliases": [],
+      "category": "ability",
+      "hero": "소전",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sojourn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파워 슬라이드",
+      "aliases": [],
+      "category": "ability",
+      "hero": "소전",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sojourn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "분열 사격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "소전",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sojourn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "오버클럭",
+      "aliases": [],
+      "category": "ability",
+      "hero": "소전",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sojourn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "팔라틴 팽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수호 태세",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "소용돌이 질주",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치솟는 베기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "칼날 투영",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "갈라내는 칼날",
+      "aliases": [],
+      "category": "ability",
+      "hero": "벤데타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/vendetta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "기관권총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솜브라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "긴급 패치",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솜브라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "사이버 스페이스",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솜브라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "위치변환기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솜브라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "EMP",
+      "aliases": [],
+      "category": "ability",
+      "hero": "솜브라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sombra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "헬릭스 소총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시에라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "추적 사격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시에라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "진동 폭약",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시에라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "앵커 드론",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시에라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "개척자",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시에라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sierra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "키라 쌍권총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "처형",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "조이라이드",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "피하기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광란의 살육",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시온",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/shion/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광자 발사기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시메트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/symmetra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "감시 포탑",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시메트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/symmetra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "순간이동기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시메트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/symmetra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광자 방벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시메트라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/symmetra/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "초구체",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시그마",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "키네틱 손아귀",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시그마",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "강착",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시그마",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "실험용 방벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시그마",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "중력 붕괴",
+      "aliases": [],
+      "category": "ability",
+      "hero": "시그마",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/sigma/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 소총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "아나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ana/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수면총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "아나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ana/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 수류탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "아나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ana/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "나노 강화제",
+      "aliases": [],
+      "category": "ability",
+      "hero": "아나",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ana/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "주작의 부채",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "불난 데 부채질",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "춤추는 불꽃",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "맹염 질주",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "불사조 승천",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "불사조 부활",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "점화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "안란",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/anran/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "개량형 융합 기관포",
+      "aliases": [],
+      "category": "ability",
+      "hero": "오리사",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "투창",
+      "aliases": [],
+      "category": "ability",
+      "hero": "오리사",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방어 강화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "오리사",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수호의 창",
+      "aliases": [],
+      "category": "ability",
+      "hero": "오리사",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "대지의 창",
+      "aliases": [],
+      "category": "ability",
+      "hero": "오리사",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/orisa/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "현무 지팡이",
+      "aliases": [],
+      "category": "ability",
+      "hero": "우양",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "회복의 물결",
+      "aliases": [],
+      "category": "ability",
+      "hero": "우양",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "격류",
+      "aliases": [],
+      "category": "ability",
+      "hero": "우양",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "해일 폭발",
+      "aliases": [],
+      "category": "ability",
+      "hero": "우양",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "수호의 파도",
+      "aliases": [],
+      "category": "ability",
+      "hero": "우양",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/wuyang/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "삼각탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "점착 폭탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "비행",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "광선 집중",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "복제",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "활공",
+      "aliases": [],
+      "category": "ability",
+      "hero": "에코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/echo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "합성 점사 소총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "엠레",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/emre/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "사이버 파편 수류탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "엠레",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/emre/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "오버라이드 프로토콜",
+      "aliases": [],
+      "category": "ability",
+      "hero": "엠레",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/emre/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 신호 변조",
+      "aliases": [],
+      "category": "ability",
+      "hero": "엠레",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/emre/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "죽음의 입맞춤",
+      "aliases": [],
+      "category": "ability",
+      "hero": "위도우메이커",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/widowmaker/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "갈고리 발사",
+      "aliases": [],
+      "category": "ability",
+      "hero": "위도우메이커",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/widowmaker/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "맹독 지뢰",
+      "aliases": [],
+      "category": "ability",
+      "hero": "위도우메이커",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/widowmaker/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "적외선 투시",
+      "aliases": [],
+      "category": "ability",
+      "hero": "위도우메이커",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/widowmaker/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "바이퍼",
+      "aliases": [],
+      "category": "ability",
+      "hero": "애쉬",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ashe/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "충격 샷건",
+      "aliases": [],
+      "category": "ability",
+      "hero": "애쉬",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ashe/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "다이너마이트",
+      "aliases": [],
+      "category": "ability",
+      "hero": "애쉬",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ashe/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "B.O.B.",
+      "aliases": [],
+      "category": "ability",
+      "hero": "애쉬",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/ashe/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "폭탄 발사기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정크랫",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "충격 지뢰",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정크랫",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "강철 덫",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정크랫",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "죽이는 타이어",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정크랫",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "완전 난장판",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정크랫",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junkrat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "입자포",
+      "aliases": [],
+      "category": "ability",
+      "hero": "자리야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "입자 방벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "자리야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방벽 씌우기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "자리야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "중력자탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "자리야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "에너지",
+      "aliases": [],
+      "category": "ability",
+      "hero": "자리야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zarya/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "태양 소총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "일리아리",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/illari/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "태양 작렬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "일리아리",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/illari/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치유의 태양석",
+      "aliases": [],
+      "category": "ability",
+      "hero": "일리아리",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/illari/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "분출",
+      "aliases": [],
+      "category": "ability",
+      "hero": "일리아리",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/illari/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "산탄총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정커퀸",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "지휘의 외침",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정커퀸",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "도륙",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정커퀸",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "살육",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정커퀸",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "아드레날린 촉진",
+      "aliases": [],
+      "category": "ability",
+      "hero": "정커퀸",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/junker-queen/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생체 냥냥탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "제트팩 캣",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "정신 없는 비행",
+      "aliases": [],
+      "category": "ability",
+      "hero": "제트팩 캣",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "생명줄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "제트팩 캣",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "골골대기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "제트팩 캣",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "납치한다냥",
+      "aliases": [],
+      "category": "ability",
+      "hero": "제트팩 캣",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/jetpack-cat/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "테슬라 캐논",
+      "aliases": [],
+      "category": "ability",
+      "hero": "윈스턴",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/winston/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "점프 팩",
+      "aliases": [],
+      "category": "ability",
+      "hero": "윈스턴",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/winston/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "방벽 생성기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "윈스턴",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/winston/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "원시의 분노",
+      "aliases": [],
+      "category": "ability",
+      "hero": "윈스턴",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/winston/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "메디블라스터",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "펄사 어뢰",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "궤도 광선",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "하이퍼 링",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "글라이드 부스터",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "화성식 오버부츠",
+      "aliases": [],
+      "category": "ability",
+      "hero": "주노",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/juno/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "파괴의 구슬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "젠야타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "부조화의 구슬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "젠야타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "조화의 구슬",
+      "aliases": [],
+      "category": "ability",
+      "hero": "젠야타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "초월",
+      "aliases": [],
+      "category": "ability",
+      "hero": "젠야타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "밀어차기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "젠야타",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/zenyatta/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "대못 발사기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "토르비욘",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "대장간 망치",
+      "aliases": [],
+      "category": "ability",
+      "hero": "토르비욘",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "포탑 설치",
+      "aliases": [],
+      "category": "ability",
+      "hero": "토르비욘",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "과부하",
+      "aliases": [],
+      "category": "ability",
+      "hero": "토르비욘",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "초고열 용광로",
+      "aliases": [],
+      "category": "ability",
+      "hero": "토르비욘",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/torbjorn/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "펄스 쌍권총",
+      "aliases": [],
+      "category": "ability",
+      "hero": "트레이서",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/tracer/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "점멸",
+      "aliases": [],
+      "category": "ability",
+      "hero": "트레이서",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/tracer/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "시간 역행",
+      "aliases": [],
+      "category": "ability",
+      "hero": "트레이서",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/tracer/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "펄스 폭탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "트레이서",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/tracer/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "피스키퍼",
+      "aliases": [],
+      "category": "ability",
+      "hero": "캐서디",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/cassidy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "황야의 무법자",
+      "aliases": [],
+      "category": "ability",
+      "hero": "캐서디",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/cassidy/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치유의 부적",
+      "aliases": [],
+      "category": "ability",
+      "hero": "키리코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "쿠나이",
+      "aliases": [],
+      "category": "ability",
+      "hero": "키리코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "순보",
+      "aliases": [],
+      "category": "ability",
+      "hero": "키리코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "정화의 방울",
+      "aliases": [],
+      "category": "ability",
+      "hero": "키리코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "여우길",
+      "aliases": [],
+      "category": "ability",
+      "hero": "키리코",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/kiriko/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "폭풍활",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "폭풍 화살",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "음파 화살",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "이단뛰기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "용의 일격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "벽 오르기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "한조",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hanzo/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로켓 런처",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "급속 추진",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "점프 추진기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "충격탄",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "포화",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "호버 추진기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "파라",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/pharah/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "올가미 사격",
+      "aliases": [],
+      "category": "ability",
+      "hero": "프레야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/freja/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "재빠른 돌진",
+      "aliases": [],
+      "category": "ability",
+      "hero": "프레야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/freja/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "정조준",
+      "aliases": [],
+      "category": "ability",
+      "hero": "프레야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/freja/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "상승기류",
+      "aliases": [],
+      "category": "ability",
+      "hero": "프레야",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/freja/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "본스퍼",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "날카로운 저항",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "덤벼들기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "가시벽",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "가시 소나기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "벽 넘기",
+      "aliases": [],
+      "category": "ability",
+      "hero": "해저드",
+      "priority": 0,
+      "source": "https://overwatch.blizzard.com/ko-kr/heroes/hazard/",
+      "source_type": "official_ko",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "T1",
+      "aliases": [
+        "티원"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "크레이지 라쿤",
+      "aliases": [
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "제타 디비전",
+      "aliases": [
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "팀 팔콘스",
+      "aliases": [
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "로제",
+      "aliases": [
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "바렐",
+      "aliases": [
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "E36",
+      "aliases": [
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "웨이보 게이밍",
+      "aliases": [
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "댈러스 퓨얼",
+      "aliases": [
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "트위스티드 마인즈",
+      "aliases": [
+        "Twisted Minds",
+        "TM"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "버투스 프로",
+      "aliases": [
+        "Virtus.Pro",
+        "VP"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "스페이스스테이션 게이밍",
+      "aliases": [
+        "Spacestation Gaming",
+        "SSG"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "팀 리퀴드",
+      "aliases": [
+        "Team Liquid",
+        "TL"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "치즈버거",
+      "aliases": [
+        "Cheeseburger",
+        "CB"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "O2 블라스트",
+      "aliases": [
+        "O2 Blast",
+        "오투"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "기케이 이스포츠",
+      "aliases": [
+        "Geekay Esports",
+        "GK"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "JD 게이밍",
+      "aliases": [
+        "JD Gaming",
+        "JDG"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "올 게이머즈",
+      "aliases": [
+        "All Gamers",
+        "AG"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "무라시 게이밍",
+      "aliases": [
+        "MURASH GAMING",
+        "MRG"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "PNHB",
+      "aliases": [
+        "Please Not Hero Ban",
+        "PNH"
+      ],
+      "category": "team",
+      "priority": 30,
+      "source": "https://owtics.gg/ko-KR/esports/team",
+      "source_type": "community_index_english_verified_ko_editorial",
+      "checked": "2026-10-22"
+    },
+    {
+      "canonical": "동학",
+      "aliases": [
+        "DONGHAK"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "자스민",
+      "aliases": [
+        "Jasm1ne"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "프라우드",
+      "aliases": [
+        "Proud"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "제스트",
+      "aliases": [
+        "ZEST"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "블리스",
+      "aliases": [
+        "Bliss"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "스큐드",
+      "aliases": [
+        "skewed"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "러쉬",
+      "aliases": [
+        "Rush"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "플레타",
+      "aliases": [
+        "Fleta"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "꿀택",
+      "aliases": [
+        "Ggultaek"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "T1",
+        "티원"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/t1",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "베르나르",
+      "aliases": [
+        "Bernar"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "밀가루",
+      "aliases": [
+        "Mealgaru"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "나이프",
+      "aliases": [
+        "Knife"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "프로퍼",
+      "aliases": [
+        "Proper"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "슈",
+      "aliases": [
+        "shu"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "바이올렛",
+      "aliases": [
+        "Viol2t"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "크러스티",
+      "aliases": [
+        "Crusty"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "트와일라잇",
+      "aliases": [
+        "Twilight"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "제타",
+        "ZETA DIVISION",
+        "ZETA",
+        "제타"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/zeta-division",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "준빈",
+      "aliases": [
+        "JunBin"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "맥스",
+      "aliases": [
+        "MAX"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "희상",
+      "aliases": [
+        "HeeSang"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "립",
+      "aliases": [
+        "LIP"
+      ],
+      "contextual_aliases": [
+        {
+          "alias": "리브라",
+          "team_context": ["라쿤", "Crazy Raccoon", "CR"],
+          "exclude_team_context": ["웨이보", "Weibo Gaming", "WBG"]
+        }
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "스토커",
+      "aliases": [
+        "Stalk3r"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "초롱",
+      "aliases": [
+        "CH0R0NG"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "비질란테",
+      "aliases": [
+        "vigilante"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "문",
+      "aliases": [
+        "MOON"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "이자야키",
+      "aliases": [
+        "Izayaki"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "파반",
+      "aliases": [
+        "Pavane"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "안스",
+      "aliases": [
+        "ANS"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "라쿤",
+        "Crazy Raccoon",
+        "CR",
+        "라쿤"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/crazy-raccoon",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "한빈",
+      "aliases": [
+        "Hanbin"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "썸원",
+      "aliases": [
+        "SOMEONE"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "체크메이트",
+      "aliases": [
+        "Checkmate"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "메리트",
+      "aliases": [
+        "MER1T"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "스핀트",
+      "aliases": [
+        "SP1NT"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "치요",
+      "aliases": [
+        "ChiYo"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "필더",
+      "aliases": [
+        "Fielder"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "나인케이",
+      "aliases": [
+        "NineK"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "정크벅",
+      "aliases": [
+        "Junkbuck"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "스파클",
+      "aliases": [
+        "Sp9rkle"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "팔콘",
+        "Team Falcons",
+        "FLC",
+        "팔콘",
+        "팔콘스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/team-falcons",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "희성",
+      "aliases": [
+        "HEESUNG"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "하이저",
+      "aliases": [
+        "HEISER"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "베키",
+      "aliases": [
+        "Becky"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "킬로",
+      "aliases": [
+        "Kilo"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "태종",
+      "aliases": [
+        "Taejong"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "아이러니",
+      "aliases": [
+        "IRONY"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "오프너",
+      "aliases": [
+        "OPENER"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "카리브",
+      "aliases": [
+        "KariV"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "아도",
+      "aliases": [
+        "Ado"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "모부기",
+      "aliases": [
+        "Mobugi"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "로제",
+        "ROZE",
+        "RØDE ZANSIDE GAMING",
+        "로데 잔사이드 게이밍"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/rde-zanside-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "케이에스지",
+      "aliases": [
+        "KSG"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "니코",
+      "aliases": [
+        "Nico"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "큐키",
+      "aliases": [
+        "qki"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "탑드래곤",
+      "aliases": [
+        "TOPDRAGON"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "클라우드",
+      "aliases": [
+        "Qloud"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "슬레이",
+      "aliases": [
+        "Sley"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "대원",
+      "aliases": [
+        "Dae1"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "페인",
+      "aliases": [
+        "PAIN"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "바렐",
+        "VARREL",
+        "VL",
+        "배럴"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/varrel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "피어리스",
+      "aliases": [
+        "Fearless"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "에디슨",
+      "aliases": [
+        "Edison"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "소울세이",
+      "aliases": [
+        "Soulsay"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "뉴제이",
+      "aliases": [
+        "NewJ"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "가이센",
+      "aliases": [
+        "Gaisen"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "와이닷",
+      "aliases": [
+        "Ydot"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "타이달라",
+      "aliases": [
+        "Tydolla"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "E36",
+        "ENTER FORCE.36",
+        "엔터포스",
+        "이삼육"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/enter-force36",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "구쉐",
+      "aliases": [
+        "Guxue"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "선조",
+      "aliases": [
+        "SUNZO"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "리브",
+      "aliases": [
+        "Leave"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "샤이",
+      "aliases": [
+        "shy"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "이수민",
+      "aliases": [
+        "LeeSooMin"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "마카",
+      "aliases": [
+        "MAKA"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "동수",
+      "aliases": [
+        "Dongsu"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "대민",
+      "aliases": [
+        "Daemin"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "웨이보",
+        "Weibo Gaming",
+        "WBG",
+        "웨이보"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/weibo-gaming",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "켈란",
+      "aliases": [
+        "Kellan"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "선준",
+      "aliases": [
+        "SeonJun"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "크로닉",
+      "aliases": [
+        "Kronik"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "씨제이",
+      "aliases": [
+        "Cjay"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "루크미노",
+      "aliases": [
+        "Lukemino"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "휘츠",
+      "aliases": [
+        "Wheats"
+      ],
+      "category": "player_or_staff",
+      "team_context": [
+        "댈러스",
+        "Dallas Fuel",
+        "Dallas",
+        "DAL",
+        "댈러스",
+        "달라스"
+      ],
+      "priority": 15,
+      "source": "https://owtics.gg/ko-KR/esports/team/dallas-fuel",
+      "source_type": "community_english_verified_ko_editorial",
+      "checked": "2026-10-22",
+      "note": "영문 닉네임 확인. 한글 음차는 편집용 초안이며 공식 한글 표기 확정이 아님. 팀 정보는 시점별 인식 힌트만 사용."
+    },
+    {
+      "canonical": "아이치",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "중계이치",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "KROW",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "OWCS",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "오버워치",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "씨나인",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "궁극기",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "거점",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "화물",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "밴픽",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "맵픽",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "히트스캔",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "다이브",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "포킹",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "러시",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "역스윕",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "한타",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "리그룹",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    },
+    {
+      "canonical": "포커싱",
+      "aliases": [],
+      "category": "channel_or_jargon",
+      "priority": 40,
+      "source_type": "channel_context_or_editorial"
+    }
+  ],
+  "terms": [
+    "독트린",
+    "D.Mon",
+    "D.Va",
+    "겐지",
+    "도미나",
+    "둠피스트",
+    "라마트라",
+    "라이프위버",
+    "라인하르트",
+    "레킹볼",
+    "로드호그",
+    "루시우",
+    "리퍼",
+    "마우가",
+    "메르시",
+    "메이",
+    "모이라",
+    "미즈키",
+    "바스티온",
+    "바티스트",
+    "벤데타",
+    "벤처",
+    "브리기테",
+    "소전",
+    "솔저: 76",
+    "솜브라",
+    "시그마",
+    "시메트라",
+    "시에라",
+    "시온",
+    "아나",
+    "안란",
+    "애쉬",
+    "에코",
+    "엠레",
+    "오리사",
+    "우양",
+    "위도우메이커",
+    "윈스턴",
+    "일리아리",
+    "자리야",
+    "정커퀸",
+    "정크랫",
+    "제트팩 캣",
+    "젠야타",
+    "주노",
+    "캐서디",
+    "키리코",
+    "토르비욘",
+    "트레이서",
+    "파라",
+    "프레야",
+    "한조",
+    "해저드",
+    "융합포",
+    "광선총",
+    "부스터",
+    "방어 매트릭스",
+    "마이크로 미사일",
+    "자폭",
+    "메카 호출",
+    "비상탈출!",
+    "플라스마 세이버 ",
+    "휴대용 융합 연발총",
+    "파워 배리어",
+    "돌진 강타",
+    "융합 연발총",
+    "추진기",
+    "한계 돌파",
+    "영겁의 홀",
+    "주입",
+    "활기 드론",
+    "추진형 장막",
+    "구제",
+    "로켓 해머",
+    "돌진",
+    "화염 강타",
+    "방벽 방패",
+    "대지분쇄",
+    "철권포",
+    "로켓 펀치",
+    "지진 강타",
+    "파워 블락",
+    "파멸의 일격",
+    "수리검",
+    "튕겨내기",
+    "질풍참",
+    "용검",
+    "사이보그의 날렵함",
+    "공허 가속기 (옴닉 형태)",
+    "공허 방벽 (옴닉 형태)",
+    "응징 (네메시스 형태)",
+    "탐식의 소용돌이",
+    "절멸",
+    "광자 매그넘",
+    "방벽 배열",
+    "소닉 리펄서",
+    "수정 발사",
+    "판옵티콘",
+    "음파 증폭기",
+    "분위기 전환!",
+    "볼륨을 높여라!",
+    "소리 파동",
+    "소리 방벽",
+    "벽 타기",
+    "돌파",
+    "터질 듯한 심장",
+    "광전사",
+    "케이지 혈투",
+    "고철 총",
+    "쓰레기 압축기",
+    "사슬 갈고리",
+    "숨 돌리기",
+    "돼재앙",
+    "헬파이어 샷건",
+    "그림자 밟기",
+    "망령화",
+    "죽음의 꽃",
+    "영혼 수확",
+    "4연장 기관총",
+    "갈고리 고정",
+    "구르기",
+    "파일드라이버",
+    "적응형 보호막",
+    "지뢰밭",
+    "치유의 꽃",
+    "가시 연사",
+    "연꽃 단상",
+    "산들 걸음",
+    "구원의 손길",
+    "생명의 나무",
+    "설정: 강습",
+    "설정: 수색",
+    "A-36 전술 수류탄",
+    "재설정",
+    "설정: 포격",
+    "생체탄 발사기",
+    "치유 파동",
+    "불사 장치",
+    "증폭 매트릭스",
+    "외골격 전투화",
+    "생체 손아귀",
+    "생체 구슬",
+    "소멸",
+    "융화",
+    "냉각총",
+    "급속 빙결",
+    "빙벽",
+    "눈보라",
+    "영혼 수리검",
+    "치유의 삿갓",
+    "속박 사슬",
+    "종이 인형 분신술",
+    "결계 성역",
+    "회복 오라",
+    "카두세우스 지팡이",
+    "카두세우스 블라스터",
+    "수호천사",
+    "부활",
+    "천사 강림",
+    "발키리",
+    "펄스 소총",
+    "질주",
+    "생체장",
+    "나선 로켓",
+    "전술 조준경",
+    "로켓 도리깨",
+    "수리 팩",
+    "도리깨 투척",
+    "방패 밀쳐내기",
+    "집결",
+    "격려",
+    "스마트 굴착기",
+    "드릴 돌진",
+    "잠복",
+    "지각 충격",
+    "레일건",
+    "파워 슬라이드",
+    "분열 사격",
+    "오버클럭",
+    "팔라틴 팽",
+    "수호 태세",
+    "소용돌이 질주",
+    "치솟는 베기",
+    "칼날 투영",
+    "갈라내는 칼날",
+    "기관권총",
+    "긴급 패치",
+    "사이버 스페이스",
+    "위치변환기",
+    "EMP",
+    "헬릭스 소총",
+    "추적 사격",
+    "진동 폭약",
+    "앵커 드론",
+    "개척자",
+    "키라 쌍권총",
+    "처형",
+    "조이라이드",
+    "피하기",
+    "광란의 살육",
+    "광자 발사기",
+    "감시 포탑",
+    "순간이동기",
+    "광자 방벽",
+    "초구체",
+    "키네틱 손아귀",
+    "강착",
+    "실험용 방벽",
+    "중력 붕괴",
+    "생체 소총",
+    "수면총",
+    "생체 수류탄",
+    "나노 강화제",
+    "주작의 부채",
+    "불난 데 부채질",
+    "춤추는 불꽃",
+    "맹염 질주",
+    "불사조 승천",
+    "불사조 부활",
+    "점화",
+    "개량형 융합 기관포",
+    "투창",
+    "방어 강화",
+    "수호의 창",
+    "대지의 창",
+    "현무 지팡이",
+    "회복의 물결",
+    "격류",
+    "해일 폭발",
+    "수호의 파도",
+    "삼각탄",
+    "점착 폭탄",
+    "비행",
+    "광선 집중",
+    "복제",
+    "활공",
+    "합성 점사 소총",
+    "사이버 파편 수류탄",
+    "오버라이드 프로토콜",
+    "생체 신호 변조",
+    "죽음의 입맞춤",
+    "갈고리 발사",
+    "맹독 지뢰",
+    "적외선 투시",
+    "바이퍼",
+    "충격 샷건",
+    "다이너마이트",
+    "B.O.B.",
+    "폭탄 발사기",
+    "충격 지뢰",
+    "강철 덫",
+    "죽이는 타이어",
+    "완전 난장판",
+    "입자포",
+    "입자 방벽",
+    "방벽 씌우기",
+    "중력자탄",
+    "에너지",
+    "태양 소총",
+    "태양 작렬",
+    "치유의 태양석",
+    "분출",
+    "산탄총",
+    "지휘의 외침",
+    "도륙",
+    "살육",
+    "아드레날린 촉진",
+    "생체 냥냥탄",
+    "정신 없는 비행",
+    "생명줄",
+    "골골대기",
+    "납치한다냥",
+    "테슬라 캐논",
+    "점프 팩",
+    "방벽 생성기",
+    "원시의 분노",
+    "메디블라스터",
+    "펄사 어뢰",
+    "궤도 광선",
+    "하이퍼 링",
+    "글라이드 부스터",
+    "화성식 오버부츠",
+    "파괴의 구슬",
+    "부조화의 구슬",
+    "조화의 구슬",
+    "초월",
+    "밀어차기",
+    "대못 발사기",
+    "대장간 망치",
+    "포탑 설치",
+    "과부하",
+    "초고열 용광로",
+    "펄스 쌍권총",
+    "점멸",
+    "시간 역행",
+    "펄스 폭탄",
+    "피스키퍼",
+    "황야의 무법자",
+    "치유의 부적",
+    "쿠나이",
+    "순보",
+    "정화의 방울",
+    "여우길",
+    "폭풍활",
+    "폭풍 화살",
+    "음파 화살",
+    "이단뛰기",
+    "용의 일격",
+    "벽 오르기",
+    "로켓 런처",
+    "급속 추진",
+    "점프 추진기",
+    "충격탄",
+    "포화",
+    "호버 추진기",
+    "올가미 사격",
+    "재빠른 돌진",
+    "정조준",
+    "상승기류",
+    "본스퍼",
+    "날카로운 저항",
+    "덤벼들기",
+    "가시벽",
+    "가시 소나기",
+    "벽 넘기",
+    "T1",
+    "크레이지 라쿤",
+    "제타 디비전",
+    "팀 팔콘스",
+    "로제",
+    "바렐",
+    "E36",
+    "웨이보 게이밍",
+    "댈러스 퓨얼",
+    "트위스티드 마인즈",
+    "버투스 프로",
+    "스페이스스테이션 게이밍",
+    "팀 리퀴드",
+    "치즈버거",
+    "O2 블라스트",
+    "기케이 이스포츠",
+    "JD 게이밍",
+    "올 게이머즈",
+    "무라시 게이밍",
+    "PNHB",
+    "동학",
+    "자스민",
+    "프라우드",
+    "제스트",
+    "블리스",
+    "스큐드",
+    "러쉬",
+    "플레타",
+    "꿀택",
+    "베르나르",
+    "밀가루",
+    "나이프",
+    "프로퍼",
+    "슈",
+    "바이올렛",
+    "크러스티",
+    "트와일라잇",
+    "준빈",
+    "맥스",
+    "희상",
+    "립",
+    "스토커",
+    "초롱",
+    "비질란테",
+    "문",
+    "이자야키",
+    "파반",
+    "안스",
+    "한빈",
+    "썸원",
+    "체크메이트",
+    "메리트",
+    "스핀트",
+    "치요",
+    "필더",
+    "나인케이",
+    "정크벅",
+    "스파클",
+    "희성",
+    "하이저",
+    "베키",
+    "킬로",
+    "태종",
+    "아이러니",
+    "오프너",
+    "카리브",
+    "아도",
+    "모부기",
+    "케이에스지",
+    "니코",
+    "큐키",
+    "탑드래곤",
+    "클라우드",
+    "슬레이",
+    "대원",
+    "페인",
+    "피어리스",
+    "에디슨",
+    "소울세이",
+    "뉴제이",
+    "가이센",
+    "와이닷",
+    "타이달라",
+    "구쉐",
+    "선조",
+    "리브",
+    "샤이",
+    "이수민",
+    "마카",
+    "동수",
+    "대민",
+    "켈란",
+    "선준",
+    "크로닉",
+    "씨제이",
+    "루크미노",
+    "휘츠",
+    "아이치",
+    "중계이치",
+    "KROW",
+    "OWCS",
+    "오버워치",
+    "씨나인",
+    "궁극기",
+    "거점",
+    "화물",
+    "밴픽",
+    "맵픽",
+    "히트스캔",
+    "다이브",
+    "포킹",
+    "러시",
+    "역스윕",
+    "한타",
+    "리그룹",
+    "포커싱"
+  ],
+  "replacements": {
+    "쏘저언": "소전",
+    "쏘젼": "소전",
+    "소죤": "소전",
+    "쏘전": "소전",
+    "오오리사": "오리사",
+    "제트팩캣": "제트팩 캣",
+    "라이프 위버": "라이프위버",
+    "위도우 메이커": "위도우메이커",
+    "정커 퀸": "정커퀸",
+    "둠 피스트": "둠피스트"
+  }
+}

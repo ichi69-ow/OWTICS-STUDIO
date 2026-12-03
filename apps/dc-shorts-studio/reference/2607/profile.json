@@ -1,0 +1,282 @@
+{
+  "source": "C:\\Users\\User\\Videos\\2607 숏츠.prproj",
+  "sha256": "8089d2c37e241679760cbe7ff7d458256ad7d808e0540dc00f5a9690117bfcf5",
+  "sequences": [
+    {
+      "id": "dbbc3125-7155-4a43-9e1e-a3686615d895",
+      "name": "시퀀스 02",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 4236.133333333333,
+      "v1_count": 86,
+      "v1_median": 5.466666666666667,
+      "text_clips": 112,
+      "main": true
+    },
+    {
+      "id": "4d2188b7-b69e-4195-b961-37b244659e85",
+      "name": "인코딩 1",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 3279.616666666667,
+      "v1_count": 26,
+      "v1_median": 8.883333333333333,
+      "text_clips": 28,
+      "main": true
+    },
+    {
+      "id": "6ed5b066-bab1-4b9e-89fe-53f5964933e5",
+      "name": "2",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 117.36666666666666,
+      "v1_count": 7,
+      "v1_median": 7.8,
+      "text_clips": 2,
+      "main": true
+    },
+    {
+      "id": "6c6b1c9f-7a24-4609-811a-15a1cc4b101d",
+      "name": "3",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 72.25,
+      "v1_count": 6,
+      "v1_median": 12.774999999999999,
+      "text_clips": 6,
+      "main": true
+    },
+    {
+      "id": "5056b859-924d-493e-b8b8-06d894ca4988",
+      "name": "4",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 502.5833333333333,
+      "v1_count": 8,
+      "v1_median": 4.925,
+      "text_clips": 6,
+      "main": true
+    },
+    {
+      "id": "242ea009-7243-4943-af53-30f44c48bd78",
+      "name": "5",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 21.3,
+      "v1_count": 5,
+      "v1_median": 3.683333333333333,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "e2740251-e162-4ef0-beb6-17352bf88810",
+      "name": "6",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 211.81666666666666,
+      "v1_count": 13,
+      "v1_median": 5.25,
+      "text_clips": 5,
+      "main": true
+    },
+    {
+      "id": "5030a0fe-3d83-4082-8efc-acb8a999221e",
+      "name": "7",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 391.8833333333333,
+      "v1_count": 8,
+      "v1_median": 8.258333333333333,
+      "text_clips": 2,
+      "main": true
+    },
+    {
+      "id": "125103c1-7460-448b-8374-88e6861e7376",
+      "name": "8",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 58.21666666666667,
+      "v1_count": 12,
+      "v1_median": 3.825,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "5770c127-b51a-44c7-ac89-88a1b916bbf8",
+      "name": "9",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 72.71666666666667,
+      "v1_count": 3,
+      "v1_median": 15.233333333333333,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "36e91085-5800-4a9d-8358-bcf3361c4d8c",
+      "name": "10",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 35.81666666666667,
+      "v1_count": 1,
+      "v1_median": 35.81666666666667,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "94321e2d-99a1-414d-8bd7-1cceb4499312",
+      "name": "11",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 105.33333333333333,
+      "v1_count": 1,
+      "v1_median": 19.416666666666668,
+      "text_clips": 6,
+      "main": true
+    },
+    {
+      "id": "05a7b41f-51dc-4015-a94b-527bc861bb6a",
+      "name": "21312",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 13.616666666666667,
+      "v1_count": 0,
+      "v1_median": null,
+      "text_clips": 2,
+      "main": false
+    },
+    {
+      "id": "d21e12f3-9b13-4ac2-9efd-8687a8266fa7",
+      "name": "12",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 662.0,
+      "v1_count": 8,
+      "v1_median": 15.908333333333333,
+      "text_clips": 2,
+      "main": true
+    },
+    {
+      "id": "576032a4-6484-4adf-a297-1865735e8719",
+      "name": "13",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 33.88333333333333,
+      "v1_count": 4,
+      "v1_median": 7.241666666666667,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "57def6c3-e516-4537-9a4a-144c813927ad",
+      "name": "14",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 44.016666666666666,
+      "v1_count": 2,
+      "v1_median": 22.008333333333333,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "57afdfdf-ea5f-4e47-b4eb-8c0cd573da91",
+      "name": "15",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 26.116666666666667,
+      "v1_count": 3,
+      "v1_median": 11.116666666666667,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "6c7ac729-cf62-4275-8611-bc1e9799c312",
+      "name": "16",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 26.2,
+      "v1_count": 4,
+      "v1_median": 4.85,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "4958aba2-c268-413c-97a0-7b6ec934000f",
+      "name": "17",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 33.916666666666664,
+      "v1_count": 2,
+      "v1_median": 16.958333333333332,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "2269156f-8cee-4808-a1d4-477ee7700cce",
+      "name": "18",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 84.15,
+      "v1_count": 8,
+      "v1_median": 5.816666666666666,
+      "text_clips": 5,
+      "main": true
+    },
+    {
+      "id": "d17e6fd6-87a0-47d2-84c9-98148b1b0175",
+      "name": "19",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 40.43333333333333,
+      "v1_count": 9,
+      "v1_median": 3.1166666666666667,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "807166f0-b0b9-4199-ae44-e0ac202657b2",
+      "name": "20",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 74.95,
+      "v1_count": 4,
+      "v1_median": 20.325000000000003,
+      "text_clips": 1,
+      "main": true
+    },
+    {
+      "id": "37ccb750-b600-4170-bce4-dac5152f4719",
+      "name": "20260722-050716-453",
+      "fps": "60",
+      "frame_rect": "0,0,1080,1920",
+      "end_seconds": 1879.1333333333334,
+      "v1_count": 61,
+      "v1_median": 6.133333333333334,
+      "text_clips": 26,
+      "main": false
+    }
+  ],
+  "font_string_candidates": [
+    [
+      "NanumGothicExtraBold",
+      142
+    ],
+    [
+      "NanumGothicBold",
+      31
+    ],
+    [
+      "NanumBarunGothicLight",
+      3
+    ],
+    [
+      "KoreanGD19-R",
+      1
+    ],
+    [
+      "KoreanGD14-R",
+      1
+    ]
+  ],
+  "limitation": "문자열·매개변수는 프로젝트에서 읽은 근거입니다. 픽셀 단위 재현과 전체 폰트 적용 여부는 미확정입니다."
+}

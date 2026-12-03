@@ -1,0 +1,70 @@
+{
+  "id": "premiere2607",
+  "name": "2607 숏츠 · 프리미어 기본형",
+  "source_project": "2607 숏츠.prproj",
+  "source_sha256": "8089d2c37e241679760cbe7ff7d458256ad7d808e0540dc00f5a9690117bfcf5",
+  "frame": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "background": "#000000",
+  "content": {
+    "x": 0,
+    "y": 384,
+    "width": 1080,
+    "height": 1152,
+    "fit": "contain"
+  },
+  "title": {
+    "font": "NanumGothic-ExtraBold.ttf",
+    "size": 72,
+    "min_size": 36,
+    "top": 201,
+    "width": 920,
+    "line_height": 84,
+    "max_lines": 2,
+    "fill": "#DCE945",
+    "stroke_fill": "#101010",
+    "stroke_width": 10,
+    "vertical_percent": 110,
+    "tracking": -10
+  },
+  "caption": {
+    "size": 48,
+    "fill": "#FFFFFF",
+    "stroke_fill": "#101010",
+    "stroke_width": 6,
+    "vertical_percent": 110,
+    "tracking": -10
+  },
+  "flow": {
+    "question_y": 455,
+    "video_y": 650,
+    "video_height": 620,
+    "answer_y": 1320
+  },
+  "footer": {
+    "cta_default": false,
+    "text": "구독  좋아요",
+    "top": 1630,
+    "size": 32
+  },
+  "evidence": {
+    "sequence_frame_and_fps": "프로젝트의 세로 시퀀스: 1080×1920, FrameRate ticks 4233600000 = 60fps",
+    "font": "NanumGothicExtraBold 문자열 142회",
+    "black_mattes": "시퀀스 19의 색상 매트 10769·10770: 각각 아래/위 80% 크롭 → 위·아래 384px 밴드",
+    "title_color": "시퀀스 19와 같은 제목을 가진 사용자 출력 영상의 제목 영역 최빈 RGB(220,233,69)",
+    "title_outline": "동일 출력 제목 외곽선 최빈 RGB(16,16,16)",
+    "title_position": "확인한 출력 3개의 제목 채움 픽셀: y=201~356. 폰트 크기·행간은 출력 기준 보정",
+    "limitations": "공통 레이아웃·제목 스타일을 재구성합니다. 프리미어 전체 타임라인·개별 마스크·확대 연출을 그대로 렌더링하지 않습니다."
+  },
+  "comments": {
+    "count": 2,
+    "layout": "original-source-table",
+    "duration_seconds": 6,
+    "filter": "meaningful-no-laughter-only",
+    "appearance": "actual-row-screenshots-first",
+    "fallback": "source-style-regular-left-aligned-table"
+  }
+}

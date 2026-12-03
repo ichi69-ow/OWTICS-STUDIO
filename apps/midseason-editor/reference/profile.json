@@ -1,0 +1,135 @@
+{
+  "source": "C:\\Users\\User\\Videos\\미드시즌.prproj",
+  "sha256": "890926ae6e78d3cb732449a0b7342f26b9fac972ab0b3b055cef8bd9d5d0aadd",
+  "sequences": [
+    {
+      "id": "e6c562b4-a256-499b-ba8d-0df5cdd32e69",
+      "name": "패치",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 775.8333333333334,
+      "v1_count": 184,
+      "v1_median": 3.0083333333333333,
+      "text_clips": 284,
+      "main": true
+    },
+    {
+      "id": "c2587bf6-51fe-4034-ad56-28b95e52b273",
+      "name": "중첩 시퀀스 01",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 30.266666666666666,
+      "v1_count": 0,
+      "v1_median": null,
+      "text_clips": 21,
+      "main": false
+    },
+    {
+      "id": "1904b201-91b3-4509-aab9-38a3c0e55176",
+      "name": "볼징징",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 1646.9,
+      "v1_count": 150,
+      "v1_median": 5.35,
+      "text_clips": 357,
+      "main": true
+    },
+    {
+      "id": "f8a62a5d-181a-47b6-bb10-579c683bdac4",
+      "name": "추가가이",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 164.86666666666667,
+      "v1_count": 53,
+      "v1_median": 2.95,
+      "text_clips": 61,
+      "main": true
+    },
+    {
+      "id": "8c4597fa-0b28-4d97-a96e-38c19973741a",
+      "name": "20261107-023047-271",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 7085.316666666667,
+      "v1_count": 1,
+      "v1_median": 7085.316666666667,
+      "text_clips": 0,
+      "main": false
+    },
+    {
+      "id": "09984dc3-e262-4575-a460-160bed614949",
+      "name": "20261107-024746-943",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 7085.316666666667,
+      "v1_count": 1,
+      "v1_median": 7085.316666666667,
+      "text_clips": 0,
+      "main": false
+    },
+    {
+      "id": "5767f905-a792-4962-bed5-c927e3dcbebd",
+      "name": "20261107-024756-288",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 5360.466666666666,
+      "v1_count": 137,
+      "v1_median": 2.533333333333333,
+      "text_clips": 0,
+      "main": false
+    },
+    {
+      "id": "9e792a6f-f49a-470d-b322-2dfa61a3bc2f",
+      "name": "20261107-043205-453",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 618.7333333333333,
+      "v1_count": 15,
+      "v1_median": 3.3666666666666667,
+      "text_clips": 0,
+      "main": false
+    },
+    {
+      "id": "d6124098-070c-4ae5-a80a-9e842b369753",
+      "name": "20261107-043557-847",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 618.7333333333333,
+      "v1_count": 15,
+      "v1_median": 3.3666666666666667,
+      "text_clips": 0,
+      "main": false
+    },
+    {
+      "id": "762fbbbd-e173-4c66-b402-c060014dcbb5",
+      "name": "20261107-043604-392",
+      "fps": "60",
+      "frame_rect": "0,0,2560,1440",
+      "end_seconds": 166.08333333333334,
+      "v1_count": 55,
+      "v1_median": 3.0166666666666666,
+      "text_clips": 0,
+      "main": false
+    }
+  ],
+  "font_string_candidates": [
+    [
+      "NanumGothicBold",
+      560
+    ],
+    [
+      "Batang",
+      62
+    ],
+    [
+      "NanumGothicExtraBold",
+      28
+    ],
+    [
+      "CHOSENJING",
+      1
+    ]
+  ],
+  "limitation": "문자열·매개변수는 프로젝트에서 읽은 근거입니다. 픽셀 단위 재현과 전체 폰트 적용 여부는 미확정입니다."
+}

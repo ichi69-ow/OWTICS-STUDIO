@@ -1,0 +1,10 @@
+# Windows x64 / Python 3.11. Install.ps1 detects NVIDIA and selects CUDA or CPU wheels.
+numpy==2.2.6
+scipy==1.15.3
+Pillow==11.3.0
+faster-whisper==1.2.0
+open_clip_torch==2.32.0
+transformers==4.49.0
+soundfile==0.13.1
+
+keyring==25.6.0

@@ -1,0 +1,13 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<h2>OBS 방송제작</h2><p id="connection">쇼츠 편집실 연결 대기</p>
+<button id="refresh">작업 목록 새로고침</button><label><input id="onlykept" type="checkbox"> 나중에 숏츠 표시한 클립만</label>
+<div id="clips"></div><p id="selected">연결할 클립을 선택하세요.</p>
+<button id="import">선택 클립 MP4 가져오기</button><small>현재 완성 MP4를 가져옵니다. 기존 자막은 영상에 포함되어 있습니다.</small>
+<label>유튜브 제목<input id="title" type="text" maxlength="100"></label>
+<button id="preset">세로 MP4 출력 프리셋 선택 (.epr)</button><small id="presetname">프리미어에서 저장한 H.264 · 9:16 출력 프리셋을 선택하세요.</small>
+<button id="sequence">현재 시퀀스 확인</button><p id="sequencename">프리미어 타임라인에서 최종 시퀀스를 여세요.</p>
+<label class="review"><input id="reviewed" type="checkbox"> 현재 시퀀스의 영상·자막·제목을 최종 검수했습니다.</label>
+<button id="send" class="primary">검수 완료 · 출력 후 비공개 업로드</button>
+<small>현재 프로젝트를 저장하고 전체 시퀀스를 출력합니다. 검수한 최종본만 기존 업로드 대기열로 전달합니다.</small>
+<p id="status" role="status"></p><button id="statusrefresh">진행 상태 확인</button><button id="cancel">현재 작업 취소 · 파일 보존</button>
+<script src="main.js"></script></body></html>

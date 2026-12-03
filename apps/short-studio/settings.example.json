@@ -1,0 +1,16 @@
+{
+  "weflab_url": "demo://weflab/chat",
+  "chat_selector": ".chat_list .chat_box.chat",
+  "mic_track": 2,
+  "mix_track": 1,
+  "audio_detector": "rhythm",
+  "auto_captions": false,
+  "publish_mode": "local",
+  "schedule_kst": "18:00",
+  "edit_minutes": 15,
+  "pre_seconds": 12,
+  "post_seconds": 5,
+  "chat_delay": 3,
+  "min_chat_per_5s": 6,
+  "laugh_threshold": 0.32
+}

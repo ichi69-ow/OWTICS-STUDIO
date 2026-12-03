@@ -1,0 +1,37 @@
+{
+  "archives": [
+    {
+      "root": "leaderboard-03ec33",
+      "baseline_commit": "7fdec49c21f8eed6e531cca82ee0cfd5ad2e93a5",
+      "archive": "projects\\recovered-worktrees\\leaderboard-03ec33.zip",
+      "sha256": "a8d3655ea24f9104023819413e6f4fb9fb957956066412e663f5989333545654",
+      "bytes": 56968908,
+      "entries": 1356
+    },
+    {
+      "root": "fable-design-cb2b2d",
+      "baseline_commit": "41a4f031acce281e5c73fcabaaee457393f48aee",
+      "archive": "projects\\recovered-worktrees\\fable-design-cb2b2d.zip",
+      "sha256": "bad7f3963f238999cab6c7566c4ad1777941228cb9a182cb45a08802931ac65a",
+      "bytes": 35447576,
+      "entries": 1568
+    },
+    {
+      "root": "game-dev-chat-c085e3",
+      "baseline_commit": "2ce7e84103613986c2cea2d140ec60ba3d3d81e9",
+      "archive": "projects\\recovered-worktrees\\game-dev-chat-c085e3.zip",
+      "sha256": "f4c411378de4c635897e0e5f82f36d8bfbdc971a90c72a10325258f8ba1a6045",
+      "bytes": 6091260,
+      "entries": 91
+    },
+    {
+      "root": "game-phase-3-wrap-up-a5e614",
+      "baseline_commit": "63b6ecd17b436044ebc2f4c490af2e3c385fa970",
+      "archive": "projects\\recovered-worktrees\\game-phase-3-wrap-up-a5e614.zip",
+      "sha256": "1cba7a61304779fbd6b8712b162c7496a53263a14a016058d793408079248c13",
+      "bytes": 11755052,
+      "entries": 1153
+    }
+  ],
+  "held": []
+}

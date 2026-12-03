@@ -79,6 +79,9 @@ def read_file(path):
         elif text.startswith('?'):
             parts=[part.strip() for part in text[1:].split('|')]
             if parts and parts[0]:candidates[normalize(parts[0])]=parts[0]
+    from studio_terms import corrections as studio_corrections
+    # App-local confirmed choices take precedence over the shared dictionary.
+    corrections={**studio_corrections(),**corrections}
     return corrections,candidates
 
 def apply_to_dictionary(dictionary,path):

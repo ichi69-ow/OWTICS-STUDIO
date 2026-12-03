@@ -36,6 +36,8 @@ def waveform(plan,cancel=lambda:False):
 
 def apply_segments(plan,segments):
     """Split retained clips along caption boundaries; preserve source mapping and exclusions."""
+    from studio_terms import correct
+    segments=[{**s,'text':correct(s['text'])} for s in segments]
     p=copy.deepcopy(plan);rate=fps(p);out={c['id']:c for c in kept(p)};result=[]
     for c in p['clips']:
         if not c['keep']:result.append(c);continue

@@ -179,9 +179,11 @@ def transcribe(path,track,segments):
                  "-map",f"0:a:{track}","-ac","1","-ar","16000",str(wav)])
             segments,_=model.transcribe(str(wav),language="ko",vad_filter=True,beam_size=2,word_timestamps=True,condition_on_previous_text=False)
             import subtitle_layout as SL
+            from studio_terms import correct
             for segment in segments:
                 if getattr(segment,'no_speech_prob',0)>.8:continue
                 timed=SL.from_words(segment.words)if getattr(segment,'words',None)else SL.normalize([{'start':segment.start,'end':segment.end,'text':segment.text}])
+                timed=SL.normalize([{**x,'text':correct(x['text'])} for x in timed])
                 result.extend({**x,'start':a+x['start'],'end':a+x['end']}for x in timed)
     return result
 

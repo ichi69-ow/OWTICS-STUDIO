@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영상 맥락 이미지 자료</title>
+<style>
+  :root{
+    --bg:#0b0d12;
+    --panel:#141821;
+    --panel2:#1b212d;
+    --line:#2a313f;
+    --ink:#f2f4f8;
+    --sub:#9aa4b4;
+    --brand:#f06414;      /* owtics 주황 */
+    --buff:#38a7ff;       /* 버프/상승 파랑 */
+    --buff2:#1f6fd6;
+    --nerf:#e5352b;       /* 너프/하락 빨강 */
+    --nerf2:#b31f18;
+    --gold:#e8b94a;
+    --tank:#5a8fd4;
+    --dmg:#e25555;
+    --sup:#5ad45a;
+    font-family:"Pretendard","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#05070b;color:var(--ink);-webkit-font-smoothing:antialiased}
+
+  /* ===== 화면 보기용 레이아웃 (영상에는 .frame 1개씩만 캡쳐) ===== */
+  .deck{display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0 80px}
+  .hint{max-width:1100px;margin:28px auto 0;color:#aab3c2;font-size:17px;line-height:1.7;
+        background:#0e121a;border:1px solid #222a38;border-radius:14px;padding:22px 26px}
+  .hint b{color:var(--brand)}
+  .hint code{background:#1a2030;padding:2px 7px;border-radius:6px;color:#cfe3ff;font-size:14px}
+
+  /* ===== 1920x1080 프레임 ===== */
+  .frame{
+    width:1920px;height:1080px;position:relative;overflow:hidden;
+    background:
+      radial-gradient(1400px 900px at 82% -10%, rgba(240,100,20,.12), transparent 60%),
+      radial-gradient(1200px 800px at -8% 110%, rgba(56,167,255,.10), transparent 60%),
+      linear-gradient(180deg,#0d1017,#070a0f 70%);
+    border:1px solid #1a2130;border-radius:10px;
+    box-shadow:0 30px 80px rgba(0,0,0,.6);
+    transform-origin:top center;
+  }
+  /* 화면에서 보기 좋게 축소(캡쳐 품질에는 영향 없음) */
+  @media (max-width:2000px){ .frame{transform:scale(.62)} .shrink{height:670px} }
+
+  .tag{position:absolute;top:44px;left:56px;display:flex;align-items:center;gap:14px;z-index:5}
+  .tag .dot{width:14px;height:14px;border-radius:50%;background:var(--brand);box-shadow:0 0 18px var(--brand)}
+  .tag .nm{font-weight:800;letter-spacing:.5px;font-size:24px}
+  .tag .nm span{color:var(--brand)}
+  .tc{position:absolute;top:46px;right:56px;font-size:20px;color:#8290a3;font-variant-numeric:tabular-nums;
+      border:1px solid #2a3344;border-radius:999px;padding:9px 20px;background:rgba(10,14,20,.6)}
+
+  .kicker{position:absolute;left:56px;font-size:28px;font-weight:800;letter-spacing:2px;color:var(--brand);text-transform:uppercase}
+  h1.title{position:absolute;left:56px;font-weight:900;line-height:1.05;letter-spacing:-1px}
+
+  .foot{position:absolute;bottom:46px;left:56px;right:56px;display:flex;justify-content:space-between;
+        align-items:center;color:#7f8ca0;font-size:22px}
+  .foot .quote{color:#cdd6e4;font-size:26px;font-weight:700}
+  .foot .quote::before{content:"“";color:var(--brand);font-size:40px;vertical-align:-8px;margin-right:4px}
+  .foot .quote::after{content:"”";color:var(--brand);font-size:40px;vertical-align:-8px;margin-left:2px}
+
+  /* 역할군 아이콘 */
+  .role{display:inline-flex;width:34px;height:34px;border-radius:9px;align-items:center;justify-content:center;flex:0 0 auto}
+  .role svg{width:20px;height:20px;display:block}
+  .role.tank{background:rgba(90,143,212,.18)} .role.tank svg{fill:#8db6ea}
+  .role.dmg{background:rgba(226,85,85,.18)}   .role.dmg svg{fill:#f08b8b}
+  .role.sup{background:rgba(90,212,90,.18)}    .role.sup svg{fill:#8ce68c}
+
+  /* ===== 공통 카드/칩 ===== */
+  .hero{display:flex;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);
+        border-radius:16px;padding:16px 20px}
+  .hero .nmk{font-size:34px;font-weight:800}
+  .hero .arrow{margin-left:auto;font-size:34px;font-weight:900;font-variant-numeric:tabular-nums}
+  .hero .why{font-size:20px;color:var(--sub);margin-top:2px}
+  .hero .nmwrap{display:flex;flex-direction:column}
+
+  .up{border-color:rgba(56,167,255,.45);background:linear-gradient(90deg,rgba(56,167,255,.12),rgba(56,167,255,.03))}
+  .up .arrow{color:var(--buff)}
+  .down{border-color:rgba(229,53,43,.45);background:linear-gradient(90deg,rgba(229,53,43,.12),rgba(229,53,43,.03))}
+  .down .arrow{color:var(--nerf)}
+
+  .colhead{display:flex;align-items:center;gap:14px;font-size:38px;font-weight:900;margin-bottom:22px}
+  .colhead .pill{font-size:22px;font-weight:800;padding:8px 18px;border-radius:999px}
+  .pill.buff{background:rgba(56,167,255,.16);color:#9fd0ff;border:1px solid rgba(56,167,255,.5)}
+  .pill.nerf{background:rgba(229,53,43,.16);color:#ffb0ab;border:1px solid rgba(229,53,43,.5)}
+</style>
+</head>
+<body>
+<div class="deck">
+
+  <div class="hint">
+    <b>영상용 맥락 이미지 6종</b> — 자막과 함께 길게(여러 컷에 걸쳐) 깔아두는 배경/설명 그래픽입니다.
+    각 프레임 우상단에 <b>권장 타임코드 구간</b>을 적어뒀어요.
+    각 프레임은 <code>1920×1080</code> 고정. 캡쳐해서 바로 오버레이로 쓰면 됩니다.
+    화면에서는 62%로 축소돼 보이지만 캡쳐 원본은 풀HD입니다.
+  </div>
+
+  <!-- ====================================================== 1 : 휴방 공지 -->
+  <section class="frame shrink" id="s1">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">00:00 ~ 00:30 · 공지</div>
+
+    <div class="kicker" style="top:150px">NOTICE</div>
+    <h1 class="title" style="top:196px;font-size:92px">쇼츠, 잠깐 쉬어갑니다</h1>
+
+    <div style="position:absolute;top:400px;left:56px;right:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:26px">
+      <div style="background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px">
+        <div style="font-size:24px;color:var(--brand);font-weight:800">2주 전</div>
+        <div style="font-size:44px;font-weight:900;margin-top:12px">목감기</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:6px">5일 다운</div>
+      </div>
+      <div style="background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px">
+        <div style="font-size:24px;color:var(--brand);font-weight:800">1주 전</div>
+        <div style="font-size:44px;font-weight:900;margin-top:12px">예비군</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:6px">일정 소화</div>
+      </div>
+      <div style="background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px">
+        <div style="font-size:24px;color:var(--brand);font-weight:800">이번주~다음주</div>
+        <div style="font-size:44px;font-weight:900;margin-top:12px">이사</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:6px">짐 정리 중</div>
+      </div>
+      <div style="background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px">
+        <div style="font-size:24px;color:var(--brand);font-weight:800">다음주</div>
+        <div style="font-size:44px;font-weight:900;margin-top:12px">지스타</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:6px">현장 방문</div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <div class="quote">원래라면 아무것도 안 올려야 되는데, 이거라도 올리는 거예요</div>
+      <div>회원 전용 영상은 미리 작업해둠</div>
+    </div>
+  </section>
+
+  <!-- ====================================================== 2 : 패치 성격 -->
+  <section class="frame shrink" id="s2">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">00:30 ~ 00:44 · 패치 노트</div>
+
+    <div class="kicker" style="top:150px">PATCH</div>
+    <h1 class="title" style="top:196px;font-size:84px">이번 패치 = <span style="color:var(--brand)">OWCS 대회 버전</span></h1>
+
+    <div style="position:absolute;top:378px;left:56px;right:56px;display:flex;gap:26px">
+      <div style="flex:1;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 32px">
+        <div style="font-size:26px;color:var(--sub)">적용 시점</div>
+        <div style="font-size:52px;font-weight:900;margin-top:8px">2일 전</div>
+      </div>
+      <div style="flex:1;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 32px">
+        <div style="font-size:26px;color:var(--sub)">밸런스 기준</div>
+        <div style="font-size:52px;font-weight:900;margin-top:8px">대회(옵챔스)</div>
+      </div>
+      <div style="flex:1.3;background:linear-gradient(90deg,rgba(240,100,20,.16),transparent);border:1px solid rgba(240,100,20,.5);border-radius:18px;padding:28px 32px">
+        <div style="font-size:26px;color:var(--brand);font-weight:800">주의</div>
+        <div style="font-size:40px;font-weight:900;margin-top:8px;line-height:1.2">오늘 대회만 보면<br>다 호들갑</div>
+      </div>
+    </div>
+
+    <div style="position:absolute;top:640px;left:56px;right:56px">
+      <div style="font-size:28px;color:var(--sub);margin-bottom:18px">패치 핵심 방향</div>
+      <div style="display:flex;gap:20px">
+        <div class="hero up" style="flex:1"><span class="role tank"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 8.5-8 11-4.6-2.5-8-6-8-11V5l8-3z"/></svg></span>
+          <div class="nmwrap"><div class="nmk">퀸</div><div class="why">대회 메타용 버프</div></div><div class="arrow">버프 ▲</div></div>
+        <div class="hero down" style="flex:1"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span>
+          <div class="nmwrap"><div class="nmk">솜브라</div><div class="why">이미 하락세인데 추가 너프</div></div><div class="arrow">너프 ▼</div></div>
+        <div class="hero down" style="flex:1"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span>
+          <div class="nmwrap"><div class="nmk">독트린</div><div class="why">너프 영향 뚜렷</div></div><div class="arrow">너프 ▼</div></div>
+      </div>
+    </div>
+
+    <div class="foot"><div class="quote">패치 다른 영상으로 다 확인했을 테니까, 짧게 볼게요</div><div></div></div>
+  </section>
+
+  <!-- ====================================================== 3 : ★ 버프/너프 메타 흐름 -->
+  <section class="frame shrink" id="s3">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">01:18 ~ 02:05 · 통계 훑기</div>
+
+    <div class="kicker" style="top:138px">META SHIFT</div>
+    <h1 class="title" style="top:182px;font-size:76px">패치 3일차 — 뭐가 뜨고 뭐가 지나</h1>
+
+    <!-- 왼쪽: 상승 -->
+    <div style="position:absolute;top:330px;left:56px;width:880px">
+      <div class="colhead"><span class="pill buff">▲ 떡상 · 회복</span></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="hero up"><span class="role dmg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></span><div class="nmwrap"><div class="nmk">트레이서</div><div class="why">떡상 중</div></div><div class="arrow">▲▲</div></div>
+        <div class="hero up"><span class="role tank"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 8.5-8 11-4.6-2.5-8-6-8-11V5l8-3z"/></svg></span><div class="nmwrap"><div class="nmk">오리사</div><div class="why">밴율 타고 급상승</div></div><div class="arrow">▲</div></div>
+        <div class="hero up"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">일리아리</div><div class="why">V자 반등, 눈에 띔</div></div><div class="arrow">▲</div></div>
+        <div class="hero up"><span class="role dmg"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg></span><div class="nmwrap"><div class="nmk">리퍼</div><div class="why">전 시즌 체급으로 복귀</div></div><div class="arrow">▲</div></div>
+        <div class="hero up"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">키리코</div><div class="why">키황 시절로 회귀? (관찰)</div></div><div class="arrow">▲?</div></div>
+      </div>
+    </div>
+
+    <!-- 오른쪽: 하락 -->
+    <div style="position:absolute;top:330px;right:56px;width:880px">
+      <div class="colhead" style="justify-content:flex-end"><span class="pill nerf">▼ 떡락 · 너프</span></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="hero down"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">독트린</div><div class="why">너프 영향, 내려오는 중</div></div><div class="arrow">▼</div></div>
+        <div class="hero down"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">솜브라</div><div class="why">하락 중 + 너프 한 방 더</div></div><div class="arrow">▼▼</div></div>
+        <div class="hero down"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">아나</div><div class="why">북미·유럽 기준 1년 중 전저점</div></div><div class="arrow">▼</div></div>
+        <div class="hero down"><span class="role sup"><svg viewBox="0 0 24 24"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><div class="nmwrap"><div class="nmk">별이 지는 밤</div><div class="why">하락세 지속</div></div><div class="arrow">▼</div></div>
+        <div class="hero" style="border-style:dashed;opacity:.85"><span class="role tank"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 8.5-8 11-4.6-2.5-8-6-8-11V5l8-3z"/></svg></span><div class="nmwrap"><div class="nmk" style="color:var(--sub)">도미나</div><div class="why">얘기는 많지만 아직 C~B 사이</div></div><div class="arrow" style="color:var(--sub)">—</div></div>
+      </div>
+    </div>
+
+    <div class="foot"><div class="quote">전 시즌으로 돌아간 느낌 — 원래 쓰던 놈들로 돌아가네</div><div></div></div>
+  </section>
+
+  <!-- ====================================================== 4 : 탱커 위기 -->
+  <section class="frame shrink" id="s4">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">02:07 ~ 03:05 · 5일 티어리스트</div>
+
+    <div class="kicker" style="top:150px;color:var(--nerf)">TANK CRISIS</div>
+    <h1 class="title" style="top:196px;font-size:88px">탱커 비상 — D티어 폭탄</h1>
+
+    <div style="position:absolute;top:388px;left:56px;width:760px;background:linear-gradient(135deg,rgba(229,53,43,.18),rgba(229,53,43,.04));border:1px solid rgba(229,53,43,.5);border-radius:22px;padding:40px">
+      <div style="font-size:30px;color:#ffb0ab;font-weight:800">B ~ S 구간 영웅 수</div>
+      <div style="font-size:150px;font-weight:900;line-height:1;margin:10px 0">10<span style="font-size:70px;color:var(--sub)">명 미만</span></div>
+      <div style="font-size:28px;color:var(--sub)">티어표 만들면서 이런 적 처음 — 양극화 심화</div>
+    </div>
+
+    <div style="position:absolute;top:388px;right:56px;width:980px">
+      <div style="font-size:30px;color:var(--sub);margin-bottom:18px">쓸 만한 탱은 사실상 가위바위보</div>
+      <div style="display:flex;gap:18px;align-items:center;justify-content:space-between">
+        <div style="flex:1;text-align:center;background:var(--panel);border:1px solid var(--tank);border-radius:18px;padding:28px 10px">
+          <div style="font-size:40px;font-weight:900">윈스턴</div></div>
+        <div style="font-size:40px;color:var(--brand);font-weight:900">▶</div>
+        <div style="flex:1;text-align:center;background:var(--panel);border:1px solid var(--tank);border-radius:18px;padding:28px 10px">
+          <div style="font-size:40px;font-weight:900">시그마</div></div>
+        <div style="font-size:40px;color:var(--brand);font-weight:900">▶</div>
+        <div style="flex:1;text-align:center;background:var(--panel);border:1px solid var(--tank);border-radius:18px;padding:28px 10px">
+          <div style="font-size:40px;font-weight:900">오리사</div></div>
+      </div>
+      <div style="margin-top:26px;background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:26px 30px">
+        <div style="font-size:26px;color:var(--sub);line-height:1.6">
+          D티어에 박힌 애들 = <b style="color:var(--ink)">너프 먹은 영웅</b> + <b style="color:var(--ink)">원래 안 쓰는 영웅</b>.
+          기대되는 신규 탱은 없음.
+        </div>
+      </div>
+    </div>
+
+    <div class="foot"><div class="quote">특정 포지션에 D가 이렇게 많이 박히는 거, 진짜 오랜만에 봐</div><div></div></div>
+  </section>
+
+  <!-- ====================================================== 5 : 뒷라인 메타 -->
+  <section class="frame shrink" id="s5">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">04:35 ~ 05:05 · 메타 결론</div>
+
+    <div class="kicker" style="top:150px">THE AXIS</div>
+    <h1 class="title" style="top:196px;font-size:84px">이번 메타의 축 = <span style="color:var(--sup)">뒷라인</span></h1>
+
+    <div style="position:absolute;top:388px;left:56px;width:1080px">
+      <div style="font-size:30px;color:var(--sub);margin-bottom:18px">서포터는 할 게 많다 — 선택지 풍부</div>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <span class="chip" style="font-size:38px;font-weight:800;background:rgba(90,212,90,.14);border:1px solid rgba(90,212,90,.5);color:#bfeebf;border-radius:14px;padding:18px 30px">상위 3대장</span>
+        <span style="font-size:38px;font-weight:800;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 30px">아나 <span style="color:var(--sub);font-size:26px">(밸류 생존)</span></span>
+        <span style="font-size:38px;font-weight:800;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 30px">브리기테</span>
+        <span style="font-size:38px;font-weight:800;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 30px">캣 (제트팩)</span>
+      </div>
+    </div>
+
+    <div style="position:absolute;top:620px;left:56px;width:1080px">
+      <div style="font-size:30px;color:var(--buff);margin-bottom:16px">탱 V자 반등 '살아있는 코인'</div>
+      <div style="display:flex;flex-wrap:wrap;gap:14px">
+        <span style="font-size:34px;font-weight:800;background:rgba(56,167,255,.1);border:1px solid rgba(56,167,255,.4);border-radius:12px;padding:14px 26px">저드</span>
+        <span style="font-size:34px;font-weight:800;background:rgba(56,167,255,.1);border:1px solid rgba(56,167,255,.4);border-radius:12px;padding:14px 26px">도미나</span>
+        <span style="font-size:34px;font-weight:800;background:rgba(56,167,255,.1);border:1px solid rgba(56,167,255,.4);border-radius:12px;padding:14px 26px">자리야</span>
+        <span style="font-size:34px;font-weight:800;background:rgba(56,167,255,.1);border:1px solid rgba(56,167,255,.4);border-radius:12px;padding:14px 26px">마우가</span>
+        <span style="font-size:34px;font-weight:800;background:rgba(56,167,255,.1);border:1px solid rgba(56,167,255,.4);border-radius:12px;padding:14px 26px">디바</span>
+      </div>
+    </div>
+
+    <div style="position:absolute;top:388px;right:56px;width:720px;height:540px;background:linear-gradient(135deg,rgba(90,212,90,.14),transparent);border:1px solid rgba(90,212,90,.4);border-radius:22px;padding:44px;display:flex;flex-direction:column;justify-content:center">
+      <div style="font-size:34px;color:var(--sub)">탱 · 딜은</div>
+      <div style="font-size:58px;font-weight:900;margin:6px 0 24px">할 게 정해졌다</div>
+      <div style="font-size:34px;color:var(--sub)">그래서 결국</div>
+      <div style="font-size:66px;font-weight:900;color:var(--sup)">뒷라인 게임</div>
+    </div>
+
+    <div class="foot"><div class="quote">위에 셋 다 좋고, 브리 코인도 있고, 캣도 있고 — 완전 뒷라인 게임이야</div><div></div></div>
+  </section>
+
+  <!-- ====================================================== 6 : 스킨 시즌 -->
+  <section class="frame shrink" id="s6">
+    <div class="tag"><div class="dot"></div><div class="nm">owtics<span>.gg</span></div></div>
+    <div class="tc">12:00 ~ 17:30 · 스킨 · 상점</div>
+
+    <div class="kicker" style="top:150px;color:var(--gold)">SKIN SEASON</div>
+    <h1 class="title" style="top:196px;font-size:84px">스킨은 풍년, <span style="color:var(--nerf)">밸패는 흉년</span></h1>
+
+    <div style="position:absolute;top:400px;left:56px;right:56px;display:flex;gap:30px">
+      <div style="flex:1;background:linear-gradient(135deg,rgba(232,185,74,.16),transparent);border:1px solid rgba(232,185,74,.5);border-radius:22px;padding:44px">
+        <div style="font-size:30px;color:var(--gold);font-weight:800">요즘 유료 스킨</div>
+        <div style="font-size:64px;font-weight:900;margin-top:14px;line-height:1.15">보는 맛이<br>확실하다</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:18px">프레야 · 벤데타(케첩) · 이펙트 변화까지</div>
+      </div>
+      <div style="flex:1;background:linear-gradient(135deg,rgba(229,53,43,.14),transparent);border:1px solid rgba(229,53,43,.45);border-radius:22px;padding:44px">
+        <div style="font-size:30px;color:#ffb0ab;font-weight:800">근데 밸런스는?</div>
+        <div style="font-size:48px;font-weight:900;margin-top:14px;line-height:1.2">스킨 잘 뽑으니까<br>밸패를 못하네</div>
+        <div style="font-size:26px;color:var(--sub);margin-top:18px">"밸패는 돈이 안 된다 이거지"</div>
+      </div>
+    </div>
+
+    <div class="foot"><div class="quote">하나하나가 사실 예술작품이다, 이제 상점을 안 볼 수가 없네</div><div></div></div>
+  </section>
+
+</div>
+</body>
+</html>

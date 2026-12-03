@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111918"><title>Riftwatch</title><style>/*@STYLE@*/</style></head>
+<body><header class="mast"><div class="mast-inner"><div class="brand"><i class="crest">✦</i><div><b data-i="title"></b><small>RIFTWATCH</small></div></div><div class="tools"><button class="quiet" data-a="help"><span>?</span> <b data-i="guide"></b></button><button class="quiet" data-a="sound" id="sound"></button><button class="quiet" data-a="settings">⚙ <b data-i="new"></b></button></div></div></header>
+<main><section class="headline"><div><div class="eyebrow"><i></i> <span data-i="mapNumber"></span></div><h1 data-i="area"></h1><p data-i="mapSub"></p></div><div class="meters" id="meters"></div></section>
+<div class="layout"><div class="left"><section class="mapbox"><div class="maptop"><div><span class="statusdot"></span><strong data-i="field"></strong> <small id="phaseLabel"></small></div><div id="maptools"></div></div><div class="mapwrap"><canvas id="map" width="800" height="422" role="img"></canvas><div id="padkeys"></div></div><div id="routebar" class="routebar"></div></section>
+<section id="command" class="card"></section><section id="lower" class="card"></section></div>
+<aside><div class="scout card" id="scout"></div><section class="control card"><nav id="tabs"></nav><div id="panel"></div></section></aside></div>
+<footer><button class="footcode" id="code" data-a="copy"></button><span data-i="save"></span></footer>
+</main><div id="toast" role="status" aria-live="polite"></div><dialog id="dialog"><div id="dialogBody"></div></dialog>
+<script>const WORDS=/*@WORDS@*/,ART=/*@ART@*/;
+function gT(k,...a){return (WORDS[k]??k).replace(/\{(\d+)\}/g,(m,i)=>a[i]??m)}
+</script><script>/*@ENGINE@*/</script><script>/*@FIELD@*/</script><script>/*@UI@*/</script></body></html>

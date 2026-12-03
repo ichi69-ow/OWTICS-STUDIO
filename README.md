@@ -15,8 +15,14 @@
 
 ‘OBS 방송제작 프로그램’에서 진행했던 [커뮤니티 숏츠 생성기](apps/dc-shorts-studio/)도 보관했다. 게시글·댓글 자료로 세로 영상을 만드는 별도의 도구이며 확인한 소스 버전은 1.4.0이다.
 
+이전 게임·데이터 대화의 결과물은 [선수 키우기와 카드 게임 HTML](projects/game-prototypes/workspace/) 및 [오버워치 메타 분석 HTML·소스](projects/overwatch-analysis/workspace/)에서도 찾을 수 있다. 생성 스크립트는 원래 상대 경로를 사용하므로 분석 프로젝트 폴더를 기준으로 실행한다.
+
+[OWL 분석 데이터와 스크립트](projects/owl-data/), [영상 설명 카드와 타이틀 모션](assets/video-explainers/), [Riftwatch 소스](projects/game-prototypes/riftwatch/)와 [배포본·디자인 시안](projects/game-prototypes/wrap-up/)도 보관한다.
+
 ## 다음 대화에서
 
 Codex에서 **OWTICS-STUDIO** 폴더를 열고 작업을 지목하면 된다. 예를 들어 “영상 사용량 확인 이어서. 효과음 하나를 쓴 프리미어 프로젝트로 집계를 검산하자”라고 하면 위 표에서 설계 가이드와 계산 예제를 바로 찾을 수 있다. 작업이 끝나면 바뀐 코드와 다음 확인 항목을 같은 커밋에 남긴다.
 
 기존 대화의 결정과 확인 범위는 [작업 기록](docs/work-history.md)에서 볼 수 있다. 영상 원본, 사용자 설정, 계정 연결 정보, 처리 중인 작업은 각 프로그램이 쓰던 PC에 있다. 이 저장소는 개발용이며 첫 커밋에 프로그램 설치나 계정 연결 작업은 포함되지 않는다.
+
+이전 정리에서 지목한 **대화 11개**와 추가 관련 대화는 [대화별 작업 인덱스](docs/work-history.md#이전-대화-11개)에서 찾을 수 있다. 작업 사이에 어떤 파일과 결정이 이어지는지는 [제작 흐름](docs/work-history.md#제작-흐름과-연동-지점)에 정리했다.
